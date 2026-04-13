@@ -3,10 +3,10 @@ import * as controller from '../controllers/exemploController.js';
 
 const router = express.Router();
 
-router.post('/', controller.criar);
-router.get('/', controller.buscarTodos);
-router.get('/:id', controller.buscarPorId);
-router.put('/:id', controller.atualizar);
-router.delete('/:id', controller.deletar);
+router.post('/api/exemplos', controller.criar);
+router.get('/api/exemplos', controller.buscarTodos);
+router.get('/api/exemplos:id', controller.buscarPorId);
+router.put('/api/exemplos:id', controller.atualizar);
+router.delete('/api/exemplos:id', controller.deletar);
 
 export default router;
